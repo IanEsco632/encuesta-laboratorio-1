@@ -22,4 +22,4 @@ Abre la dirección que muestra Vite. Si ya tienes el archivo de bloqueo, tambié
 
 ## Declaración de uso de IA
 
-Se utilizó Codex como apoyo para la implementación de componentes, los estilos y la verificación de los requisitos. Se reorganizó la interfaz del ejercicio de nivelación en componentes individuales, se incorporaron las opciones y los formularios del laboratorio y se ajustó la presentación.
+Se utilizó Codex como apoyo para la implementación de componentes, los estilos y la verificación de los requisitos.
