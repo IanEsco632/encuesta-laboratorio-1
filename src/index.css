@@ -128,8 +128,13 @@ button {
   margin-block-start: 0.75rem;
 }
 
-button:hover {
+button:hover:not(:disabled) {
   background: var(--heading);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
 }
 
 :focus-visible {
