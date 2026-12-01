@@ -29,13 +29,13 @@ function App() {
 
   return (
     <>
-      <Header answeredCount={answeredCount} total={questions.length} />
+      <Header answered={answeredCount} total={questions.length} />
       <main className="layout">
-        <Panel id="register" title="Registro">
+        <Panel title="Registro">
           <RegisterForm />
         </Panel>
 
-        <Panel id="survey" title="Preguntas">
+        <Panel title="Preguntas">
           <QuestionCard question={firstQuestion} number={1} total={questions.length}>
             <ChoiceOption
               questionId={firstQuestion.id}
@@ -91,12 +91,17 @@ function App() {
               onAnswer={handleAnswer}
             />
           </QuestionCard>
-          <button className="clear-answers" type="button" onClick={handleClearAnswers} disabled={answeredCount === 0}>
+          <button
+            className="clear-answers"
+            type="button"
+            onClick={handleClearAnswers}
+            disabled={answeredCount === 0}
+          >
             Borrar mis respuestas
           </button>
         </Panel>
 
-        <Panel id="admin" title="Administración">
+        <Panel title="Administración">
           <AdminQuestionForm />
         </Panel>
       </main>

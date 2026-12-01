@@ -22,4 +22,4 @@ Abre la dirección que muestra Vite. Si ya tienes el archivo de bloqueo, tambié
 
 ## Declaración de uso de IA
 
-Se utilizó Codex como apoyo para la implementación de componentes, los estilos y la verificación de los requisitos.
+Se utilizó Codex como apoyo para la implementación de componentes, los estilos y la verificación de los requisitos del Laboratorio 1. En el Laboratorio 2 se utilizó para implementar los manejadores de eventos, gestionar el estado de las respuestas, mostrar el progreso y vincular los títulos de los paneles mediante `useId`.
