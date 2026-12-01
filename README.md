@@ -31,3 +31,11 @@ Se utilizó Codex como apoyo para la implementación de componentes, los estilos
 3. En **Elements**, inspecciona el párrafo con `aria-live="polite"` y cambia una respuesta. React conserva el párrafo y los controles existentes. Actualiza el texto del progreso cuando cambia el número de preguntas respondidas. Los radios reflejan el nuevo valor en su propiedad `checked`.
 4. En **Elements → Accessibility**, las tres secciones tienen los nombres Registro, Preguntas y Administración. Cada instancia de `Panel` enlaza su sección con su propio título mediante el identificador de `useId()`.
 
+5. Con las tres preguntas respondidas, abre **Components**, selecciona `App` y despliega **hooks → State**. El objeto contiene las tres respuestas. `Header` recibe el progreso calculado a partir de ese objeto.
+6. Selecciona la opción marcada en **Components**. En sus props aparecen `checked`, `questionId` y `onAnswer`. `QuestionCard` contiene esa opción a través de `children`. En **rendered by** aparece `App`, porque su JSX creó la instancia. Al elegir una opción, el hijo avisa con `onAnswer(questionId, value)` y `App` reemplaza el objeto de respuestas.
+
+### Evidencias
+
+- [Encuesta respondida y consola](evidencias/Lab2_Escobar_Ian_encuesta.png)
+- [Estado de App en React DevTools](evidencias/Lab2_Escobar_Ian_devtools.png)
+
