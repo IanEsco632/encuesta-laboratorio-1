@@ -1,4 +1,4 @@
-const ChoiceOption = ({ questionId, option, required = false }) => {
+const ChoiceOption = ({ questionId, option, required = false, onAnswer }) => {
   const groupName = `question-${questionId}`
   const optionId = `${groupName}-${option.value}`
 
@@ -10,6 +10,7 @@ const ChoiceOption = ({ questionId, option, required = false }) => {
         type="radio"
         value={option.value}
         required={required}
+        onChange={(event) => onAnswer(questionId, event.target.value)}
       />
       <label htmlFor={optionId}>{option.label}</label>
     </div>

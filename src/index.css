@@ -124,6 +124,10 @@ button {
   cursor: pointer;
 }
 
+.clear-answers {
+  margin-block-start: 0.75rem;
+}
+
 button:hover {
   background: var(--heading);
 }
