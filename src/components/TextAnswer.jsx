@@ -1,6 +1,10 @@
 const TextAnswer = ({ questionId, value, onAnswer }) => {
   const answerId = `question-${questionId}-answer`
 
+  function handleChange(event) {
+    onAnswer(questionId, event.target.value)
+  }
+
   return (
     <div className="field">
       <label htmlFor={answerId}>Tu respuesta</label>
@@ -9,7 +13,7 @@ const TextAnswer = ({ questionId, value, onAnswer }) => {
         name={answerId}
         rows={2}
         value={value}
-        onChange={(event) => onAnswer(questionId, event.target.value)}
+        onChange={handleChange}
       />
     </div>
   )

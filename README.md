@@ -1,17 +1,17 @@
 # Encuesta de la clase
 
-Laboratorio 1 de Programación Integrativa de Componentes Web. Las pantallas de registro, preguntas y administración se muestran juntas. En esta etapa los formularios son estáticos y los controles se pueden probar en el navegador.
+Laboratorio 2 de Programación Integrativa de Componentes Web, desarrollado sobre el Laboratorio 1. Registro, Preguntas y Administración comparten una página. Al responder, el encabezado indica el avance. «Borrar mis respuestas» reinicia la encuesta.
 
 ## Ejecutar en local
 
 Con Node.js 22 LTS (22.12 o posterior) y npm, ejecuta desde la raíz del repositorio:
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
-Abre la dirección que muestra Vite. Si ya tienes el archivo de bloqueo, también puedes usar `npm ci`. Para generar la compilación de producción, ejecuta `npm run build`. Para revisar el código con Oxlint, ejecuta `npm run lint`.
+Abre la dirección que muestra Vite. Para generar la compilación de producción, ejecuta `npm run build`. Para revisar el código con Oxlint, ejecuta `npm run lint`.
 
 ## Estructura
 
@@ -22,4 +22,12 @@ Abre la dirección que muestra Vite. Si ya tienes el archivo de bloqueo, tambié
 
 ## Declaración de uso de IA
 
-Se utilizó Codex como apoyo para la implementación de componentes, los estilos y la verificación de los requisitos del Laboratorio 1. En el Laboratorio 2 se utilizó para implementar los manejadores de eventos, gestionar el estado de las respuestas, mostrar el progreso y vincular los títulos de los paneles mediante `useId`.
+Se utilizó Codex como apoyo para la implementación de componentes, los estilos y la verificación de los requisitos del Laboratorio 1. En el Laboratorio 2 se utilizó para implementar los manejadores de eventos, gestionar el estado de las respuestas, mostrar el progreso y vincular los títulos de los paneles mediante `useId`. También ayudó a comprobar el DOM, preparar las capturas de React DevTools y verificar el proyecto en un clon limpio.
+
+## Demo del Laboratorio 2
+
+1. Abre la pestaña **Console** del navegador. Marca «De 2 a 5» y cambia a «Más de 5». El encabezado sigue en «Respondiste 1 de 3 preguntas» porque las dos opciones pertenecen a la pregunta 1.
+2. Marca «Shadow DOM» y escribe una respuesta en la tercera pregunta. El contador llega a 3. Borra el texto y vuelve a 2. Pulsa **Borrar mis respuestas** para reiniciar los tres controles y deshabilitar el botón.
+3. En **Elements**, inspecciona el párrafo con `aria-live="polite"` y cambia una respuesta. React conserva el párrafo y los controles existentes. Actualiza el texto del progreso cuando cambia el número de preguntas respondidas. Los radios reflejan el nuevo valor en su propiedad `checked`.
+4. En **Elements → Accessibility**, las tres secciones tienen los nombres Registro, Preguntas y Administración. Cada instancia de `Panel` enlaza su sección con su propio título mediante el identificador de `useId()`.
+
