@@ -22,7 +22,7 @@ Abre la dirección que muestra Vite. Para generar la compilación de producción
 
 ## Declaración de uso de IA
 
-Se utilizó Codex como apoyo para la implementación de componentes, los estilos y la verificación de los requisitos del Laboratorio 1. En el Laboratorio 2 se utilizó para implementar los manejadores de eventos, gestionar el estado de las respuestas, mostrar el progreso y vincular los títulos de los paneles mediante `useId`. También ayudó a comprobar el DOM, preparar las capturas de React DevTools y verificar el proyecto en un clon limpio.
+Se utilizó Codex como apoyo para la implementación de componentes, los estilos y la verificación de los requisitos del Laboratorio 1. En el Laboratorio 2, Codex apoyó el desarrollo de la encuesta y ayudó a verificar que funcionara correctamente.
 
 ## Demo del Laboratorio 2
 
